@@ -1,0 +1,15 @@
+{
+  "name": "qconnect",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace frontend",
+    "start": "npm start --workspace backend",
+    "seed": "npm run seed --workspace backend",
+    "install:all": "npm install --workspaces"
+  }
+}
